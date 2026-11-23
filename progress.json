@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-25T10:30:22.763Z",
+  "generated_at": "2026-11-28T18:53:59.149Z",
   "items": {
     "math:62": {
       "kind": "math",
@@ -731,6 +731,32 @@
       "path": "math/0304-dspark-confidence-scheduled-variable-length-verification",
       "first_solved_at": "2026-11-25T10:30:21.685Z",
       "last_pushed_at": "2026-11-25T10:30:21.685Z"
+    },
+    "problem:417": {
+      "kind": "problem",
+      "id": "417",
+      "title": "Classify LLM Prefill vs Decode as Compute-Bound or Memory-Bound",
+      "difficulty": "medium",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/417",
+      "path": "problems/0417-classify-llm-prefill-vs-decode-as-compute-bound-or-memory-bound",
+      "first_solved_at": "2026-11-23T19:13:23.335Z",
+      "last_pushed_at": "2026-11-23T19:13:23.335Z",
+      "language": "python",
+      "lines": 64
+    },
+    "problem:418": {
+      "kind": "problem",
+      "id": "418",
+      "title": "Estimate KV Cache Size from Model Config",
+      "difficulty": "medium",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/418",
+      "path": "problems/0418-estimate-kv-cache-size-from-model-config",
+      "first_solved_at": "2026-11-23T20:44:05.429Z",
+      "last_pushed_at": "2026-11-23T20:44:05.429Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
