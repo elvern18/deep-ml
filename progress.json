@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:53:59.149Z",
+  "generated_at": "2026-11-28T18:54:01.840Z",
   "items": {
     "math:62": {
       "kind": "math",
@@ -757,6 +757,67 @@
       "last_pushed_at": "2026-11-23T20:44:05.429Z",
       "language": "python",
       "lines": 40
+    },
+    "math:67": {
+      "kind": "math",
+      "id": "67",
+      "title": "PagedAttention Internal Fragmentation",
+      "difficulty": "easy",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/67",
+      "path": "math/0067-pagedattention-internal-fragmentation",
+      "first_solved_at": "2026-11-24T06:23:43.298Z",
+      "last_pushed_at": "2026-11-24T06:23:43.298Z"
+    },
+    "math:68": {
+      "kind": "math",
+      "id": "68",
+      "title": "Prefix-Cache Hit Rate and TTFT",
+      "difficulty": "easy",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/68",
+      "path": "math/0068-prefix-cache-hit-rate-and-ttft",
+      "first_solved_at": "2026-11-24T07:47:08.673Z",
+      "last_pushed_at": "2026-11-24T07:47:08.673Z"
+    },
+    "problem:376": {
+      "kind": "problem",
+      "id": "376",
+      "title": "KV Cache for Efficient Autoregressive Attention",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/376",
+      "path": "problems/0376-kv-cache-for-efficient-autoregressive-attention",
+      "first_solved_at": "2026-11-24T08:36:26.017Z",
+      "last_pushed_at": "2026-11-24T08:36:26.017Z",
+      "language": "python",
+      "lines": 36
+    },
+    "problem:492": {
+      "kind": "problem",
+      "id": "492",
+      "title": "Implementing PagedAttention: Block-wise Attention Computation",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/492",
+      "path": "problems/0492-implementing-pagedattention-block-wise-attention-computation",
+      "first_solved_at": "2026-11-24T17:25:14.339Z",
+      "last_pushed_at": "2026-11-24T17:25:14.339Z",
+      "language": "python",
+      "lines": 43
+    },
+    "problem:425": {
+      "kind": "problem",
+      "id": "425",
+      "title": "Continuous Batching (In-Flight Batching) Simulator",
+      "difficulty": "medium",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/425",
+      "path": "problems/0425-continuous-batching-in-flight-batching-simulator",
+      "first_solved_at": "2026-11-24T19:44:53.174Z",
+      "last_pushed_at": "2026-11-24T19:44:53.174Z",
+      "language": "python",
+      "lines": 92
     }
   }
 }
