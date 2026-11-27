@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:54:04.498Z",
+  "generated_at": "2026-11-28T18:54:06.782Z",
   "items": {
     "math:62": {
       "kind": "math",
@@ -831,6 +831,45 @@
       "last_pushed_at": "2026-11-26T17:37:44.072Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:430": {
+      "kind": "problem",
+      "id": "430",
+      "title": "Draft-Target Speculative Decoding Simulation",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/430",
+      "path": "problems/0430-draft-target-speculative-decoding-simulation",
+      "first_solved_at": "2026-11-27T12:23:39.869Z",
+      "last_pushed_at": "2026-11-27T12:23:39.869Z",
+      "language": "python",
+      "lines": 64
+    },
+    "problem:394": {
+      "kind": "problem",
+      "id": "394",
+      "title": "Implement Speculative Decoding Verification",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/394",
+      "path": "problems/0394-implement-speculative-decoding-verification",
+      "first_solved_at": "2026-11-27T13:49:44.801Z",
+      "last_pushed_at": "2026-11-27T13:49:44.801Z",
+      "language": "python",
+      "lines": 45
+    },
+    "problem:1638": {
+      "kind": "problem",
+      "id": "1638",
+      "title": "DSpark Verification Planner: Global Top-k on Acceptance Confidence",
+      "difficulty": "medium",
+      "category": "Inference",
+      "url": "https://www.deep-ml.com/problems/1638",
+      "path": "problems/1638-dspark-verification-planner-global-top-k-on-acceptance-confidence",
+      "first_solved_at": "2026-11-27T14:13:35.533Z",
+      "last_pushed_at": "2026-11-27T14:13:35.533Z",
+      "language": "python",
+      "lines": 38
     }
   }
 }

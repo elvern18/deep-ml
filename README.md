@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**67** solved · 45 problems · 2 labs · 20 math
+**70** solved · 48 problems · 2 labs · 20 math
 
 ![Coverage](./coverage.svg)
 
@@ -40,7 +40,9 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Classify LLM Prefill vs Decode as Compute-Bound or Memory-Bound](https://www.deep-ml.com/problems/417) | medium | 2026-11-23 | [solution](problems/0417-classify-llm-prefill-vs-decode-as-compute-bound-or-memory-bound) |
 | [Continuous Batching (In-Flight Batching) Simulator](https://www.deep-ml.com/problems/425) | medium | 2026-11-24 | [solution](problems/0425-continuous-batching-in-flight-batching-simulator) |
 | [CosineAnnealingLR Learning Rate Scheduler](https://www.deep-ml.com/problems/155) | medium | 2026-11-22 | [solution](problems/0155-cosineannealinglr-learning-rate-scheduler) |
+| [Draft-Target Speculative Decoding Simulation](https://www.deep-ml.com/problems/430) | medium | 2026-11-27 | [solution](problems/0430-draft-target-speculative-decoding-simulation) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-11-23 | [solution](problems/0151-dropout-layer) |
+| [DSpark Verification Planner: Global Top-k on Acceptance Confidence](https://www.deep-ml.com/problems/1638) | medium | 2026-11-27 | [solution](problems/1638-dspark-verification-planner-global-top-k-on-acceptance-confidence) |
 | [Estimate KV Cache Size from Model Config](https://www.deep-ml.com/problems/418) | medium | 2026-11-23 | [solution](problems/0418-estimate-kv-cache-size-from-model-config) |
 | [Gaussian Elimination for Solving Linear Systems](https://www.deep-ml.com/problems/58) | medium | 2026-10-31 | [solution](problems/0058-gaussian-elimination-for-solving-linear-systems) |
 | [Gradient Clipping by Global Norm](https://www.deep-ml.com/problems/197) | medium | 2026-11-22 | [solution](problems/0197-gradient-clipping-by-global-norm) |
@@ -55,6 +57,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Numerically Stable Cross-Entropy](https://www.deep-ml.com/problems/914) | medium | 2026-11-23 | [solution](problems/0914-numerically-stable-cross-entropy) |
 | [Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | medium | 2026-11-07 | [solution](problems/0025-single-neuron-with-backpropagation) |
 | [Vectorizing with jax.vmap](https://www.deep-ml.com/problems/1328) | medium | 2026-11-21 | [solution](problems/1328-vectorizing-with-jax-vmap) |
+| [Implement Speculative Decoding Verification](https://www.deep-ml.com/problems/394) | hard | 2026-11-27 | [solution](problems/0394-implement-speculative-decoding-verification) |
 | [Implementing PagedAttention: Block-wise Attention Computation](https://www.deep-ml.com/problems/492) | hard | 2026-11-24 | [solution](problems/0492-implementing-pagedattention-block-wise-attention-computation) |
 | [QR Decomposition](https://www.deep-ml.com/problems/201) | hard | 2026-11-02 | [solution](problems/0201-qr-decomposition) |
 
