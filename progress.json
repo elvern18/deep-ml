@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:54:06.782Z",
+  "generated_at": "2026-11-28T18:54:09.163Z",
   "items": {
     "math:62": {
       "kind": "math",
@@ -767,7 +767,7 @@
       "url": "https://www.deep-ml.com/math-problems/67",
       "path": "math/0067-pagedattention-internal-fragmentation",
       "first_solved_at": "2026-11-24T06:23:43.298Z",
-      "last_pushed_at": "2026-11-24T06:23:43.298Z"
+      "last_pushed_at": "2026-11-28T18:54:09.161Z"
     },
     "math:68": {
       "kind": "math",
@@ -778,7 +778,7 @@
       "url": "https://www.deep-ml.com/math-problems/68",
       "path": "math/0068-prefix-cache-hit-rate-and-ttft",
       "first_solved_at": "2026-11-24T07:47:08.673Z",
-      "last_pushed_at": "2026-11-24T07:47:08.673Z"
+      "last_pushed_at": "2026-11-28T18:54:09.161Z"
     },
     "problem:376": {
       "kind": "problem",
