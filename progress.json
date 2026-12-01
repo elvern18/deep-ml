@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:54:09.163Z",
+  "generated_at": "2026-12-01T12:38:54.331Z",
   "items": {
     "math:62": {
       "kind": "math",
@@ -870,6 +870,17 @@
       "last_pushed_at": "2026-11-27T14:13:35.533Z",
       "language": "python",
       "lines": 38
+    },
+    "math:45": {
+      "kind": "math",
+      "id": "45",
+      "title": "Uniform Quantization: Scale and Zero-Point",
+      "difficulty": "medium",
+      "category": "Quantization",
+      "url": "https://www.deep-ml.com/math-problems/45",
+      "path": "math/0045-uniform-quantization-scale-and-zero-point",
+      "first_solved_at": "2026-12-01T12:38:53.467Z",
+      "last_pushed_at": "2026-12-01T12:38:53.467Z"
     }
   }
 }
