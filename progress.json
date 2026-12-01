@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:38:54.331Z",
+  "generated_at": "2026-12-01T21:36:16.550Z",
   "items": {
     "math:62": {
       "kind": "math",
@@ -881,6 +881,17 @@
       "path": "math/0045-uniform-quantization-scale-and-zero-point",
       "first_solved_at": "2026-12-01T12:38:53.467Z",
       "last_pushed_at": "2026-12-01T12:38:53.467Z"
+    },
+    "math:307": {
+      "kind": "math",
+      "id": "307",
+      "title": "Prefill and Decode in Different Datacenters: The Transfer Budget",
+      "difficulty": "easy",
+      "category": "Inference Engineering",
+      "url": "https://www.deep-ml.com/math-problems/307",
+      "path": "math/0307-prefill-and-decode-in-different-datacenters-the-transfer-budget",
+      "first_solved_at": "2026-12-01T21:36:15.811Z",
+      "last_pushed_at": "2026-12-01T21:36:15.811Z"
     }
   }
 }
